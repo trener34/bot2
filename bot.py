@@ -88,7 +88,7 @@ def get_keyboard():
     for i in range(1, SEATS + 1):
         seat = str(i)
         if seat in data["main"]:
-            text = f"❌ {data['main'][seat]}"
+            text = f" {data['main'][seat]}"
         else:
             text = "✅"
 
@@ -104,7 +104,7 @@ def get_keyboard():
         kb.append(row)
 
     kb.append([
-        InlineKeyboardButton(text="🕒 Записаться в резерв", callback_data="reserve"),
+        InlineKeyboardButton(text="🕒 В резерв", callback_data="reserve"),
         InlineKeyboardButton(text="🚪 Отписаться", callback_data="leave")
     ])
 
@@ -210,3 +210,4 @@ async def main():
 
 if __name__ == "__main__":
     asyncio.run(main())
+
